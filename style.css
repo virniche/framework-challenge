@@ -1,0 +1,68 @@
+
+body {
+  background-color: #160d24;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+
+.carousel-item img {
+  height: 600px;
+  object-fit: cover;
+  filter: brightness(55%);
+}
+
+.carousel-caption {
+  bottom: 25%;
+}
+
+.carousel-caption h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.btn {
+  background-color: #9333ea;
+  border-color: #9333ea;
+  padding: 12px 25px;
+}
+
+.btn:hover {
+  background-color: #7e22ce;
+  border-color: #7e22ce;
+}
+
+
+h2 {
+  color: #d8b4fe;
+  font-weight: bold;
+}
+
+.card {
+  background-color: #28163d;
+  color: white;
+  border: 1px solid #663399;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #241039;
+  color: #d8b4fe;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 400px;
+  }
+
+  .carousel-caption {
+    bottom: 15%;
+  }
+}
