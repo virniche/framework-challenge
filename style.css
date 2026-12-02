@@ -8,6 +8,7 @@ h1, h2, h3 {
     font-family: 'Emilys Candy', cursive; 
 }
 
+
 .carousel-item img {
   height: 600px;
   object-fit: cover;
@@ -22,17 +23,6 @@ h1, h2, h3 {
   font-size: clamp(2rem, 5vw, 4rem);
   font-weight: bold;
   color: #ffffff;
-}
-
-.btn {
-  background-color: #9333ea;
-  border-color: #9333ea;
-  padding: 12px 25px;
-}
-
-.btn:hover {
-  background-color: #7e22ce;
-  border-color: #7e22ce;
 }
 
 
